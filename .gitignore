@@ -1,0 +1,23 @@
+# Environments
+.venv/
+.testvenv/
+venv/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.idea/
+.vscode/
+
+# Personal / scratch (not part of the published project)
+mastery/
+app/check.py
+*.pdf
+01_Master_Plan.md
+03_Days_01_to_15_FastAPI.md
